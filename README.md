@@ -1,0 +1,2 @@
+# ovastrika-fashion
+Ethnic website
