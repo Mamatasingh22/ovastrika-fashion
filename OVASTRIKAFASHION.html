@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>OVASTRIKA FASHION | Premium Women's Ethnic Wear</title>
+
+<meta
+name="description"
+content="Shop Premium Kurta Sets, Churidar Sets, Sarees and Women's Ethnic Wear at OVASTRIKA FASHION. Elegance Rooted in Tradition.">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#fff8f4;
+}
+
+header{
+background:#7A1E2C;
+color:white;
+padding:15px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+letter-spacing:1px;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:white;
+font-weight:500;
+}
+
+.icons{
+display:flex;
+gap:15px;
+font-size:22px;
+cursor:pointer;
+}
+
+.hero{
+height:600px;
+background:
+linear-gradient(
+rgba(0,0,0,.45),
+rgba(0,0,0,.45)
+),
+url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1400&q=80');
+
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:65px;
+margin-bottom:15px;
+}
+
+.hero h2{
+color:#D4AF37;
+margin-bottom:15px;
+font-size:28px;
+}
+
+.hero p{
+font-size:20px;
+max-width:750px;
+line-height:1.6;
+}
+
+.search-section{
+padding:40px;
+text-align:center;
+background:white;
+}
+
+.search-section input{
+width:350px;
+max-width:90%;
+padding:14px;
+border:1px solid #ccc;
+border-radius:30px;
+}
+
+.filters{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+margin-top:20px;
+}
+
+.filters button{
+padding:10px 20px;
+border:none;
+background:#D4AF37;
+color:black;
+cursor:pointer;
+border-radius:30px;
+font-weight:bold;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+color:#7A1E2C;
+margin-bottom:40px;
+}
+
+.featured{
+padding:60px 5%;
+background:white;
+}
+
+.products{
+padding:60px 5%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:350px;
+object-fit:cover;
+}
+
+.card-body{
+padding:20px;
+}
+
+.card-body h3{
+margin-bottom:10px;
+color:#7A1E2C;
+}
+
+.price{
+font-size:24px;
+font-weight:bold;
+color:#D4AF37;
+margin:10px 0;
+}
+
+.buttons{
+display:flex;
+gap:10px;
+}
+
+.buttons button{
+flex:1;
+padding:12px;
+border:none;
+cursor:pointer;
+border-radius:8px;
+}
+
+.cart-btn{
+background:#7A1E2C;
+color:white;
+}
+
+.wish-btn{
+background:#D4AF37;
+}
+
+.cart-panel{
+position:fixed;
+top:0;
+right:-420px;
+width:380px;
+height:100%;
+background:white;
+padding:25px;
+box-shadow:-2px 0 15px rgba(0,0,0,.25);
+transition:.4s;
+overflow:auto;
+z-index:999;
+}
+
+.cart-panel.active{
+right:0;
+}
+
+.cart-item{
+padding:15px 0;
+border-bottom:1px solid #ddd;
+}
+
+.checkout{
+width:100%;
+padding:14px;
+background:#7A1E2C;
+color:white;
+border:none;
+margin-top:20px;
+cursor:pointer;
+}
+
+footer{
+background:#111;
+color:white;
+padding:40px;
+text-align:center;
+margin-top:40px;
+}
+
+footer p{
+margin-top:10px;
+line-height:1.8;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+.hero h2{
+font-size:22px;
+}
+
+nav{
+display:none;
+}
+
+.logo{
+font-size:20px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+OVASTRIKA FASHION
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Kurta</a>
+<a href="#">Kurta + Pant Set</a>
+<a href="#">Churidar</a>
+<a href="#">Saree</a>
+</nav>
+
+<div class="icons">
+<span onclick="toggleCart()">🛒</span>
+<span>❤️</span>
+</div>
+
+</header>
+
+<section class="hero">
+
+<h1>OVASTRIKA FASHION</h1>
+
+<h2>
+Elegance Rooted in Tradition
+</h2>
+
+<p>
+Discover Premium Kurtas, Churidar Sets,
+Kurta-Pant Sets & Saree Collections
+Designed for the Modern Woman.
+</p>
+
+</section>
+
+<section class="search-section">
+
+<input
+type="text"
+id="search"
+placeholder="Search Products...">
+
+<div class="filters">
+
+<button>All</button>
+<button>Kurta</button>
+<button>Kurta + Pant Set</button>
+<button>Churidar Set</button>
+<button>Saree Set</button>
+
+</div>
+
+</section>
+
+<section class="featured">
+
+<h2 class="section-title">
+Featured Collections
+</h2>
+
+<div class="filters">
+
+<button>New Arrivals</button>
+<button>Best Sellers</button>
+<button>Wedding Wear</button>
+<button>Festive Collection</button>
+<button>Office Wear</button>
+
+</div>
+
+</section>
+
+<section class="products">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1583391733981-8491cf0d3a6d">
+
+<div class="card-body">
+
+<h3>Designer Kurta</h3>
+
+<div class="price">$49.99</div>
+
+<div class="buttons">
+<button
+class="cart-btn"
+onclick="addToCart('Designer Kurta',49.99)">
+Add To Cart
+</button>
+
+<button class="wish-btn">
+❤️
+</button>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1">
+
+<div class="card-body">
+
+<h3>Kurta Pant Set</h3>
+
+<div class="price">$69.99</div>
+
+<div class="buttons">
+
+<button
+class="cart-btn"
+onclick="addToCart('Kurta Pant Set',69.99)">
+Add To Cart
+</button>
+
+<button class="wish-btn">
+❤️
+</button>
+
+</div>
+
+</div>
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1575936123452-b67c3203c357">
+
+<div class="card-body">
+
+<h3>Full Churidar Set</h3>
+
+<div class="price">$84.99</div>
+
+<div class="buttons">
+
+<button
+class="cart-btn"
+onclick="addToCart('Full Churidar Set',84.99)">
+Add To Cart
+</button>
+
+<button class="wish-btn">
+❤️
+</button>
+
+</div>
+
+</div>
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf">
+
+<div class="card-body">
+
+<h3>Saree + Blouse Set</h3>
+
+<div class="price">$119.99</div>
+
+<div class="buttons">
+
+<button
+class="cart-btn"
+onclick="addToCart('Saree Set',119.99)">
+Add To Cart
+</button>
+
+<button class="wish-btn">
+❤️
+</button>
+
+</div>
+
+</div>
+</div>
+
+</section>
+
+<div class="cart-panel" id="cartPanel">
+
+<h2>Shopping Cart</h2>
+
+<br>
+
+<div id="cartItems"></div>
+
+<br>
+
+<h3 id="total">
+Total : $0.00
+</h3>
+
+<button class="checkout">
+Proceed To Checkout
+</button>
+
+</div>
+
+<footer>
+
+<h2>
+OVASTRIKA FASHION
+</h2>
+
+<p>
+Elegance Rooted in Tradition
+</p>
+
+<p>
+Kurta | Kurta + Pant Sets |
+Full Churidar Sets |
+Saree + Blouse Sets
+</p>
+
+<p>
+Wedding Wear |
+Festive Collection |
+New Arrivals |
+Best Sellers
+</p>
+
+<p>
+© 2026 OVASTRIKA FASHION.
+All Rights Reserved.
+</p>
+
+</footer>
+
+<script>
+
+let cart = [];
+let total = 0;
+
+function toggleCart(){
+
+document
+.getElementById('cartPanel')
+.classList.toggle('active');
+
+}
+
+function addToCart(name,price){
+
+cart.push({
+name,
+price
+});
+
+total+=price;
+
+renderCart();
+
+}
+
+function renderCart(){
+
+let html='';
+
+cart.forEach(item=>{
+
+html += `
+<div class="cart-item">
+<strong>${item.name}</strong><br>
+$${item.price.toFixed(2)}
+</div>
+`;
+
+});
+
+document.getElementById("cartItems").innerHTML = html;
+
+document.getElementById("total").innerHTML =
+"Total : $" + total.toFixed(2);
+
+}
+
+</script>
+
+</body>
+</html>
